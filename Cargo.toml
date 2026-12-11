@@ -1,0 +1,17 @@
+[package]
+name = "bitfield-decode"
+version = "0.1.0"
+edition = "2021"
+authors = ["Lukas Vesely"]
+license = "MIT"
+description = "Decode a packed integer into named bitfield slices from a mask spec"
+
+[lib]
+name = "bitfield"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bitfield"
+path = "src/main.rs"
+
+[dependencies]
